@@ -11,7 +11,6 @@ L = [0]
 
 for i in range(1000):
     shag = random.normal(0, 1)
-
     if shag > 0:
         x += 1
     else:
@@ -51,7 +50,7 @@ for i in range(1000):
 
 
 ax2 = fig.add_subplot(132)
-ax2.hist(particles, bins=30)
+ax2.hist(particles, bins=50)
 ax2.set_xlabel('x')
 ax2.set_ylabel('Количество частиц')
 ax2.grid()
